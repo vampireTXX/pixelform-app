@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+:root {
+  /* 设计令牌 —— 严格取自设计稿 */
+  --color-bg: #0A0A0A;
+  --color-green: #00FF88;
+  --color-pink: #FF3366;
+  --color-yellow: #FFD400;
+  --color-text-primary: #F2F2F0;
+  --color-text-secondary: #8A8F98;
+  --color-text-muted: #565B63;
+  --color-surface: #0F1012;
+  --color-surface-2: #111214;
+  --color-bottom: #0D0E10;
+  --color-divider: #222428;
+  --color-border: #2E3036;
+  --color-border-chip: #26292B;
+  --color-border-btn: #3B3D42;
+
+  /* 像素装饰灰阶 */
+  --pixel-1: #1A1C1F;
+  --pixel-2: #2A2D31;
+  --pixel-3: #1E2126;
+  --pixel-4: #3A3E44;
+
+  /* 页脚渐变条色带 */
+  --strip-1: #33EE77;
+  --strip-2: #66DD60;
+  --strip-3: #99CC49;
+  --strip-4: #C8B93C;
+  --strip-5: #FDA523;
+  --strip-6: #F87733;
+}
+
+@layer base {
+  html,
+  body {
+    height: 100%;
+  }
+
+  /* 字体栈 —— 直接定义，不经 CSS 变量 */
+  .font-noto {
+    font-family: "Noto Sans SC", sans-serif;
+  }
+  .font-press-start {
+    font-family: "Press Start 2P", monospace;
+  }
+  .font-vt323 {
+    font-family: "VT323", monospace;
+  }
+  .font-silkscreen {
+    font-family: "Silkscreen", monospace;
+  }
+}
+
+@layer utilities {
+  /* Hero 绿色主标题：荧光辉光 + 硬边粉影（设计稿双 DROP_SHADOW 还原） */
+  .title-green-glow {
+    text-shadow:
+      0 0 32px rgba(0, 255, 135, 0.35),
+      5px 5px 0 #FF3366;
+  }
+}
